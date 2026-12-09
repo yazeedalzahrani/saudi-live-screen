@@ -158,6 +158,8 @@
     .head,.foot { padding-left:20px; padding-right:20px; }
   }
   @media (prefers-reduced-motion: reduce) { .scale span { transition:none; } }
+  a.newslink { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(217,132,90,.6); }
+  a.newslink:hover { color: #D9845A; }
 </style>
 </head>
 <body>
@@ -349,8 +351,11 @@
       var li = document.createElement("li");
       var t = document.createElement("time"); t.textContent = it[0]; li.appendChild(t);
       var d = document.createElement("div");
-      var h3 = document.createElement("h3"); h3.textContent = it[1]; d.appendChild(h3);
-      var p = document.createElement("p"); p.textContent = it[2]; d.appendChild(p);
+      var h3 = document.createElement("h3");
+      if (it[3]) { var a = document.createElement("a"); a.href = it[3]; a.target = "_blank"; a.rel = "noopener"; a.className = "newslink"; a.textContent = it[1] + " ↗"; h3.appendChild(a); }
+      else h3.textContent = it[1];
+      d.appendChild(h3);
+      if (it[2]) { var p = document.createElement("p"); p.textContent = it[2]; d.appendChild(p); }
       li.appendChild(d);
       ol.appendChild(li);
     });
@@ -459,11 +464,20 @@
     if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? i + 1 : i - 1);
   });
 
+  // Read the Advisory Watch's live files (same site), and fall back to the local copies if they are unavailable.
+  var LIVE_BASE = "/Travel-advisory-watch/";
   var DATA_URL = "data.json";
   var FLIGHTS_URL = "flights.json";
+  function getJSON(name) {
+    return fetch(LIVE_BASE + name, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .catch(function () { return fetch(name, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }); });
+  }
   var flightsAll = [];
-  fetch(FLIGHTS_URL, { cache: "no-store" }).then(function (r) { return r.json(); })
-    .then(function (d) { flightsAll = d.flights || []; renderCardFlights(); }).catch(function () { flightsAll = []; });
+  function loadFlights() {
+    getJSON(FLIGHTS_URL).then(function (d) { flightsAll = d.flights || []; renderCardFlights(); }).catch(function () {});
+  }
+  loadFlights();
 
   var FLAG_BY_CODE = { UK:"🇬🇧", US:"🇺🇸", FR:"🇫🇷", IT:"🇮🇹", DE:"🇩🇪", ES:"🇪🇸", RU:"🇷🇺", CN:"🇨🇳", IN:"🇮🇳" };
   var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
@@ -572,8 +586,8 @@
     });
     BRIEFS = {}; POINTS = {};
     rows.forEach(function (c, k) {
-      BRIEFS[c.name] = (c.history || []).slice(0, 3).map(function (h) {
-        return [fmtDate(h.date), h.tag || "Update", h.text || h.title || ""];
+      BRIEFS[c.name] = (c.history || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).slice(0, 3).map(function (h) {
+        return [fmtDate(h.date), h.title || h.tag || "Update", h.text || "", h.url || c.url || ""];
       });
       POINTS[c.name] = [c.detail || "See the official source for full detail."];
     });
@@ -593,15 +607,14 @@
     go(i < COUNTRIES.length ? i : 0);
   }
   function loadData() {
-    fetch(DATA_URL, { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    getJSON(DATA_URL)
       .then(applyData)
       .catch(function (e) { console.warn("Live data unavailable.", e); setLiveStatus(false); });
   }
   go(0);
   showWelcome();
   loadData();
-  setInterval(loadData, 30 * 60 * 1000);
+  setInterval(function () { loadData(); loadFlights(); }, 30 * 60 * 1000);
   setInterval(tick, 100);
 </script>
 </body>
