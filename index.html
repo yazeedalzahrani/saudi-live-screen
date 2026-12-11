@@ -36,7 +36,9 @@
   .index li button[aria-current="true"] { background:var(--raised); border-left-color:var(--accent); }
   .index .fl { font-size:20px; }
   .index .nm { font-size:15px; font-weight:600; display:block; }
-  .index .lv { font-size:12px; color:var(--muted); display:block; margin-top:2px; }
+  .index .lv { font-size:12px; color:var(--muted); display:block; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .index li button { padding:7px 12px; }
+  .index li button > span:last-child { min-width:0; }
 
   /* Stage */
   .stage { display:flex; flex-direction:column; min-height:0; }
@@ -393,7 +395,7 @@
     document.getElementById("next").textContent = COUNTRIES[(i + 1) % COUNTRIES.length].name;
     renderCardFlights();
     Array.prototype.forEach.call(scale.children, function (s, k) { s.classList.toggle("on", k < c.meter); });
-    Array.prototype.forEach.call(list.querySelectorAll("button"), function (b, k) { b.setAttribute("aria-current", k === i ? "true" : "false"); });
+    Array.prototype.forEach.call(list.querySelectorAll("button"), function (b, k) { b.setAttribute("aria-current", k === i ? "true" : "false"); }); var cur = list.querySelectorAll("button")[i]; if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest", behavior: "smooth" });
     renderUpdates(c);
     elapsed = 0;
   }
@@ -479,7 +481,7 @@
   }
   loadFlights();
 
-  var FLAG_BY_CODE = { UK:"🇬🇧", US:"🇺🇸", FR:"🇫🇷", IT:"🇮🇹", DE:"🇩🇪", ES:"🇪🇸", RU:"🇷🇺", CN:"🇨🇳", IN:"🇮🇳" };
+  var FLAG_BY_CODE = { UK:"🇬🇧", US:"🇺🇸", FR:"🇫🇷", IT:"🇮🇹", DE:"🇩🇪", ES:"🇪🇸", RU:"🇷🇺", CN:"🇨🇳", IN:"🇮🇳", CA:"🇨🇦", MY:"🇲🇾", ID:"🇮🇩", TR:"🇹🇷", KZ:"🇰🇿", BD:"🇧🇩", UZ:"🇺🇿" };
   var MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   function fmtDate(s) {
     var p = String(s || "").slice(0, 10).split("-");
