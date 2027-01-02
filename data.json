@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T08:53:15Z",
+  "checked_at": "2027-01-02T16:11:43Z",
   "errors": [],
   "countries": [
     {
@@ -93,7 +93,7 @@
           "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia"
         }
       ],
-      "last_ok": "2027-01-02T08:50:59Z"
+      "last_ok": "2027-01-02T16:09:41Z"
     },
     {
       "id": "us",
@@ -309,7 +309,7 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html"
         }
       ],
-      "last_ok": "2027-01-02T08:51:16Z"
+      "last_ok": "2027-01-02T16:09:57Z"
     },
     {
       "id": "fr",
@@ -387,7 +387,7 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/arabie-saoudite/conseils-aux-voyageurs-securite"
         }
       ],
-      "last_ok": "2027-01-02T08:51:04Z",
+      "last_ok": "2027-01-02T16:09:43Z",
       "page_date": "10 novembre 2026",
       "headline_original": "Date de mise à jour le : 10 novembre 2026"
     },
@@ -404,6 +404,15 @@
       "headline": "Postpone all travel to Saudi Arabia",
       "detail": "Notice dated 09.12.2026: do not use Saudi airports; use those in neighbouring countries; use transport other than flights; in Riyadh, avoid the KAFD financial district and other sensitive areas; never travel to Jazan, Najran, Aseer or the Yemen border. Automatic summary of the official text.",
       "history": [
+        {
+          "stamp": "f5fa6dcf132d",
+          "date": "2027-01-02",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Sicurezza nella regione del Golfo / Alla luce dei nuovi attacchi nella regione si raccomanda la massima cautela negli spostamenti, limitandoli allo stretto necessario, evitando in particolare di avvicinarsi a installazioni militari e in / Si raccomanda di attenersi a tutti gli avvisi e allerte emanati dalle autorità locali. (+5 more lines).",
+          "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
+        },
         {
           "stamp": "9f0ac30fe53a",
           "date": "2026-12-10",
@@ -475,7 +484,7 @@
           "url": "https://www.viaggiaresicuri.it/find-country/country/SAU"
         }
       ],
-      "last_ok": "2027-01-02T08:51:10Z",
+      "last_ok": "2027-01-02T16:09:48Z",
       "page_date": "09.12.2026",
       "headline_it": "Arabia Saudita: Sicurezza - Aggiornamento.",
       "public_updated_at": "2026-12-09T00:00:00+00:00",
@@ -636,7 +645,7 @@
         }
       ],
       "public_updated_at": "2026-12-09T15:49:09+00:00",
-      "last_ok": "2027-01-02T08:51:15Z",
+      "last_ok": "2027-01-02T16:09:57Z",
       "headline_original": "Travel warning (Reisewarnung) for the whole country"
     },
     {
@@ -742,7 +751,7 @@
           "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=arabia-saudi"
         }
       ],
-      "last_ok": "2027-01-02T08:51:12Z",
+      "last_ok": "2027-01-02T16:09:51Z",
       "page_date": "2 de enero de 2027",
       "headline_es": "Recomendaciones vigentes a 2 de enero de 2027",
       "headline_original": "Current recommendations as of 2 January 2027"
@@ -770,7 +779,7 @@
           "url": "https://www.kdmid.ru/docs/saudi-arabia/information-about-the-country/"
         }
       ],
-      "last_ok": "2027-01-02T08:51:14Z"
+      "last_ok": "2027-01-02T16:09:55Z"
     },
     {
       "id": "cn",
@@ -831,7 +840,7 @@
           "url": "http://sa.china-embassy.gov.cn"
         }
       ],
-      "last_ok": "2027-01-02T08:51:18Z"
+      "last_ok": "2027-01-02T16:10:00Z"
     },
     {
       "id": "in",
@@ -892,7 +901,7 @@
           "url": "https://www.eoiriyadh.gov.in/page/travel-advisory-for-yemen-dated-11-july-2026/"
         }
       ],
-      "last_ok": "2027-01-02T08:51:29Z"
+      "last_ok": "2027-01-02T16:10:11Z"
     },
     {
       "id": "ca",
@@ -903,11 +912,11 @@
       "mode": "auto",
       "url": "https://travel.gc.ca/destinations/saudi-arabia",
       "link_label": "travel.gc.ca: Saudi Arabia",
-      "headline": "Avoid non-essential travel, with no-go areas",
-      "detail": "Notice dated 02 January 2027: avoid all travel to Riyadh's King Abdullah Financial District; avoid all travel to Asir, Jazan and Najran provinces; avoid all travel to the Yemen border. Automatic summary of the official text.",
+      "headline": "Avoid all travel (whole country)",
+      "detail": "Notice dated 02 January 2027: avoid all travel to Asir, Jazan and Najran provinces. Automatic summary of the official text.",
       "public_updated_at": "2026-11-23T00:00:00+00:00",
       "scale": {
-        "value": 3,
+        "value": 4,
         "max": 4,
         "names": [
           "Normal precautions",
@@ -936,6 +945,24 @@
           "url": "https://travel.gc.ca/destinations/saudi-arabia"
         },
         {
+          "stamp": "b9a1ba16f2f4",
+          "date": "2027-01-02",
+          "kind": "warn",
+          "tag": "Official notice",
+          "title": "Risk level section – avoid all travel to Saudi Arabia",
+          "text": "Advice now: Avoid all travel (whole country): avoid all travel to Asir, Jazan and Najran provinces.",
+          "url": "https://travel.gc.ca/destinations/saudi-arabia"
+        },
+        {
+          "stamp": "9e61d8c6e93c",
+          "date": "2027-01-02",
+          "kind": "info",
+          "tag": "Page changed",
+          "title": "Official page wording changed",
+          "text": "New wording (original language): Latest updates: Risk level section – avoid all travel to Saudi Arabia / Last updated: 02 January 2027 07:32 ET / Saudi Arabia - AVOID ALL TRAVEL (+2 more lines).",
+          "url": "https://travel.gc.ca/destinations/saudi-arabia"
+        },
+        {
           "stamp": "1201e942b825",
           "date": "2026-12-06",
           "kind": "warn",
@@ -955,10 +982,10 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:51:31Z",
+      "last_ok": "2027-01-02T16:10:12Z",
       "headline_seed": "Avoid non-essential travel, with no-go areas",
       "page_date": "02 January 2027",
-      "headline_original": "Safety and security section – added information on military activity in the Middle East"
+      "headline_original": "Risk level section – avoid all travel to Saudi Arabia"
     },
     {
       "id": "my",
@@ -1002,7 +1029,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:51:34Z"
+      "last_ok": "2027-01-02T16:10:15Z"
     },
     {
       "id": "id",
@@ -1037,7 +1064,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:51:58Z"
+      "last_ok": "2027-01-02T16:10:38Z"
     },
     {
       "id": "tr",
@@ -1090,7 +1117,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:51:59Z"
+      "last_ok": "2027-01-02T16:10:40Z"
     },
     {
       "id": "kz",
@@ -1116,7 +1143,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:52:17Z"
+      "last_ok": "2027-01-02T16:10:46Z"
     },
     {
       "id": "bd",
@@ -1142,7 +1169,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:52:59Z"
+      "last_ok": "2027-01-02T16:11:28Z"
     },
     {
       "id": "uz",
@@ -1168,7 +1195,7 @@
         }
       ],
       "verified": "2026-12-11",
-      "last_ok": "2027-01-02T08:53:15Z"
+      "last_ok": "2027-01-02T16:11:43Z"
     }
   ],
   "map": {
@@ -1221,31 +1248,27 @@
           "url": "https://www.flightradar24.com/data/airports/ruh/arrivals"
         },
         "latest": {
-          "as_of": "14–22 Dec 2026",
+          "as_of": "2 Jan 2027",
           "items": [
             {
-              "text": "Partially reopened; Qatar Airways is back with daily flights (14 Dec)",
-              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+              "text": "Saudia has suspended flights to and from Kuwait, Abu Dhabi, Dubai, Doha and Bahrain until 11:00 on 3 Jan (2 Jan)",
+              "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+            },
+            {
+              "text": "Iranian missiles aimed at Al-Kharj, south-east of Riyadh, were intercepted (2 Jan); expect short-notice disruption",
+              "url": null
+            },
+            {
+              "text": "Etihad's Abu Dhabi–Riyadh flights cancelled until 20 Jan",
+              "url": "https://gulfnews.com/1.500795813"
+            },
+            {
+              "text": "KLM cancelled until 26 Mar; Lufthansa Group until 7 Jan; IndiGo until 15 Jan",
+              "url": "https://aircargoweek.com/?p=119343"
             },
             {
               "text": "Germany (22 Dec): flights at Riyadh are still severely restricted",
-              "url": "https://www.auswaertiges-amt.de/de/service/laender/saudiarabien-node/saudiarabiensicherheit-202298"
-            },
-            {
-              "text": "Air India and Air India Express suspended until 31 Dec",
-              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
-            },
-            {
-              "text": "Etihad's Abu Dhabi–Riyadh flights cancelled until 31 Dec",
-              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
-            },
-            {
-              "text": "KLM suspended until 10 Jan 2027",
-              "url": "https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799"
-            },
-            {
-              "text": "Some Riyadh flights are being diverted to Qassim and Medina",
-              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+              "url": null
             }
           ]
         }
@@ -1271,15 +1294,19 @@
           "url": "https://www.flightradar24.com/data/airports/jed/arrivals"
         },
         "latest": {
-          "as_of": "14–22 Dec 2026",
+          "as_of": "2 Jan 2027",
           "items": [
             {
-              "text": "Open, with some delays and cancellations; check with your airline before travelling (14 Dec)",
-              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+              "text": "Saudia's flights to Kuwait, Abu Dhabi, Dubai, Doha and Bahrain suspended until 11:00 on 3 Jan (2 Jan)",
+              "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
             },
             {
-              "text": "Air India suspended until 31 Dec; Air India Express restarting in phases",
-              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-air-india-express"
+              "text": "Open; Etihad's Abu Dhabi–Jeddah flights still operating",
+              "url": "https://gulfnews.com/1.500795813"
+            },
+            {
+              "text": "IndiGo has resumed some Jeddah flights",
+              "url": "https://thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam"
             }
           ]
         }
@@ -1305,19 +1332,15 @@
           "url": "https://www.flightradar24.com/data/airports/dmm/arrivals"
         },
         "latest": {
-          "as_of": "14–22 Dec 2026",
+          "as_of": "2 Jan 2027",
           "items": [
             {
-              "text": "Qatar Airways is back with daily flights (14 Dec)",
-              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
+              "text": "Saudia's Gulf flights suspended until 11:00 on 3 Jan (2 Jan)",
+              "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
             },
             {
-              "text": "Air India and Etihad suspended until 31 Dec",
-              "url": "https://www.timeoutriyadh.com/news/riyadh-airport-flight-cancellations-latest"
-            },
-            {
-              "text": "KLM suspended until 10 Jan 2027",
-              "url": "https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799"
+              "text": "Etihad cancelled until 20 Jan; KLM until 26 Mar; IndiGo until 6 Jan",
+              "url": "https://gulfnews.com/1.500795813"
             }
           ]
         }
@@ -1340,11 +1363,11 @@
           "url": "https://www.flightradar24.com/data/airports/med/arrivals"
         },
         "latest": {
-          "as_of": "14–22 Dec 2026",
+          "as_of": "2 Jan 2027",
           "items": [
             {
-              "text": "Taking some flights diverted from Riyadh (14 Dec)",
-              "url": "https://www.timeoutjeddah.com/news/jeddah-airport-flight-cancellations"
+              "text": "Open; IndiGo has resumed some Medina flights",
+              "url": "https://thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam"
             }
           ]
         }
@@ -1366,7 +1389,17 @@
           "cancelled": 0,
           "summary": "Operating normally: Saudi airlines plus Air Cairo, Nile Air and Tarco Air.",
           "url": "https://www.flightradar24.com/data/airports/ahb/arrivals"
-        }
+        },
+        "latest": {
+          "as_of": "2 Jan 2027",
+          "items": [
+            {
+              "text": "No confirmed change today. Southern airports near the Yemen border have closed at short notice before; check with your airline.",
+              "url": null
+            }
+          ]
+        },
+        "status_label": "Check"
       },
       {
         "id": "jaz",
@@ -1385,7 +1418,17 @@
           "cancelled": 0,
           "summary": "No flights listed in or out of the airport for 24 hours.",
           "url": "https://www.flightradar24.com/data/airports/giz/arrivals"
-        }
+        },
+        "latest": {
+          "as_of": "2 Jan 2027",
+          "items": [
+            {
+              "text": "No confirmed change today. Southern airports near the Yemen border have closed at short notice before; check with your airline.",
+              "url": null
+            }
+          ]
+        },
+        "status_label": "Check"
       },
       {
         "id": "njr",
@@ -1404,7 +1447,17 @@
           "cancelled": 0,
           "summary": "No flights listed in or out of the airport for 24 hours.",
           "url": "https://www.flightradar24.com/data/airports/eam/arrivals"
-        }
+        },
+        "latest": {
+          "as_of": "2 Jan 2027",
+          "items": [
+            {
+              "text": "No confirmed change today. Southern airports near the Yemen border have closed at short notice before; check with your airline.",
+              "url": null
+            }
+          ]
+        },
+        "status_label": "Check"
       }
     ]
   }
